@@ -1,4 +1,42 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Icymis on Cybersecurity Blog</title><link>https://sk3rts.rocks/icymi/</link><description>Recent content in Icymis on Cybersecurity Blog</description><generator>Hugo</generator><language>en</language><copyright>Matthew Toms-Zuberec</copyright><lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://sk3rts.rocks/icymi/index.xml" rel="self" type="application/rss+xml"/><item><title>ICYMI: 2026-12-02</title><link>https://sk3rts.rocks/icymi/icymi-2026-12-02/</link><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate><guid>https://sk3rts.rocks/icymi/icymi-2026-12-02/</guid><description>&lt;hr>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Icymis on Cybersecurity Blog</title><link>https://sk3rts.rocks/icymi/</link><description>Recent content in Icymis on Cybersecurity Blog</description><generator>Hugo</generator><language>en</language><copyright>Matthew Toms-Zuberec</copyright><lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://sk3rts.rocks/icymi/index.xml" rel="self" type="application/rss+xml"/><item><title>ICYMI: 2026-12-04</title><link>https://sk3rts.rocks/icymi/icymi-2026-12-04/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><guid>https://sk3rts.rocks/icymi/icymi-2026-12-04/</guid><description>&lt;hr>
+&lt;h2 id="latest-headlines">Latest Headlines&lt;/h2>
+&lt;ul>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html">Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html">GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html">Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html">ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html">Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html">New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets&lt;/a>&lt;/p></description></item><item><title>ICYMI: 2026-12-03</title><link>https://sk3rts.rocks/icymi/icymi-2026-12-03/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://sk3rts.rocks/icymi/icymi-2026-12-03/</guid><description>&lt;hr>
+&lt;h2 id="latest-headlines">Latest Headlines&lt;/h2>
+&lt;ul>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html">Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html">ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html">Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html">8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html">Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/lunex-stealer-targets-european.html">Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension&lt;/a>&lt;/p></description></item><item><title>ICYMI: 2026-12-02</title><link>https://sk3rts.rocks/icymi/icymi-2026-12-02/</link><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate><guid>https://sk3rts.rocks/icymi/icymi-2026-12-02/</guid><description>&lt;hr>
 &lt;h2 id="latest-headlines">Latest Headlines&lt;/h2>
 &lt;ul>
 &lt;li>
