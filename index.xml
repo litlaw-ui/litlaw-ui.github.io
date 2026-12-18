@@ -1,4 +1,23 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Cybersecurity Blog</title><link>https://sk3rts.rocks/</link><description>Recent content on Cybersecurity Blog</description><generator>Hugo</generator><language>en</language><copyright>Matthew Toms-Zuberec</copyright><lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://sk3rts.rocks/index.xml" rel="self" type="application/rss+xml"/><item><title>ICYMI: 2026-12-16</title><link>https://sk3rts.rocks/icymi/icymi-2026-12-16/</link><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate><guid>https://sk3rts.rocks/icymi/icymi-2026-12-16/</guid><description>&lt;hr>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Cybersecurity Blog</title><link>https://sk3rts.rocks/</link><description>Recent content on Cybersecurity Blog</description><generator>Hugo</generator><language>en</language><copyright>Matthew Toms-Zuberec</copyright><lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://sk3rts.rocks/index.xml" rel="self" type="application/rss+xml"/><item><title>ICYMI: 2026-12-17</title><link>https://sk3rts.rocks/icymi/icymi-2026-12-17/</link><pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate><guid>https://sk3rts.rocks/icymi/icymi-2026-12-17/</guid><description>&lt;hr>
+&lt;h2 id="latest-headlines">Latest Headlines&lt;/h2>
+&lt;ul>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html">Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html">ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html">PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html">AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html">AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html">Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests&lt;/a>&lt;/p></description></item><item><title>ICYMI: 2026-12-16</title><link>https://sk3rts.rocks/icymi/icymi-2026-12-16/</link><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate><guid>https://sk3rts.rocks/icymi/icymi-2026-12-16/</guid><description>&lt;hr>
 &lt;h2 id="latest-headlines">Latest Headlines&lt;/h2>
 &lt;ul>
 &lt;li>
