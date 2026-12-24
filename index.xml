@@ -1,4 +1,23 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Cybersecurity Blog</title><link>https://sk3rts.rocks/</link><description>Recent content on Cybersecurity Blog</description><generator>Hugo</generator><language>en</language><copyright>Matthew Toms-Zuberec</copyright><lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://sk3rts.rocks/index.xml" rel="self" type="application/rss+xml"/><item><title>ICYMI: 2026-12-22</title><link>https://sk3rts.rocks/icymi/icymi-2026-12-22/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sk3rts.rocks/icymi/icymi-2026-12-22/</guid><description>&lt;hr>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Cybersecurity Blog</title><link>https://sk3rts.rocks/</link><description>Recent content on Cybersecurity Blog</description><generator>Hugo</generator><language>en</language><copyright>Matthew Toms-Zuberec</copyright><lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://sk3rts.rocks/index.xml" rel="self" type="application/rss+xml"/><item><title>ICYMI: 2026-12-23</title><link>https://sk3rts.rocks/icymi/icymi-2026-12-23/</link><pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate><guid>https://sk3rts.rocks/icymi/icymi-2026-12-23/</guid><description>&lt;hr>
+&lt;h2 id="latest-headlines">Latest Headlines&lt;/h2>
+&lt;ul>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html">Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html">New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html">Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/grafana-patches-critical-sql.html">Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html">Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html">DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers&lt;/a>&lt;/p></description></item><item><title>ICYMI: 2026-12-22</title><link>https://sk3rts.rocks/icymi/icymi-2026-12-22/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sk3rts.rocks/icymi/icymi-2026-12-22/</guid><description>&lt;hr>
 &lt;h2 id="latest-headlines">Latest Headlines&lt;/h2>
 &lt;ul>
 &lt;li>
