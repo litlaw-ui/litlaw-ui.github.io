@@ -1,4 +1,23 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Cybersecurity Blog</title><link>https://sk3rts.rocks/</link><description>Recent content on Cybersecurity Blog</description><generator>Hugo</generator><language>en</language><copyright>Matthew Toms-Zuberec</copyright><lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://sk3rts.rocks/index.xml" rel="self" type="application/rss+xml"/><item><title>ICYMI: 2026-12-28</title><link>https://sk3rts.rocks/icymi/icymi-2026-12-28/</link><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate><guid>https://sk3rts.rocks/icymi/icymi-2026-12-28/</guid><description>&lt;hr>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Cybersecurity Blog</title><link>https://sk3rts.rocks/</link><description>Recent content on Cybersecurity Blog</description><generator>Hugo</generator><language>en</language><copyright>Matthew Toms-Zuberec</copyright><lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://sk3rts.rocks/index.xml" rel="self" type="application/rss+xml"/><item><title>ICYMI: 2026-12-29</title><link>https://sk3rts.rocks/icymi/icymi-2026-12-29/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><guid>https://sk3rts.rocks/icymi/icymi-2026-12-29/</guid><description>&lt;hr>
+&lt;h2 id="latest-headlines">Latest Headlines&lt;/h2>
+&lt;ul>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html">Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html">Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html">QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren&amp;rsquo;t Enough&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html">New &amp;ldquo;BunkerBuster&amp;rdquo; Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html">Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;a href="https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html">A Defensive Framework to Mitigate Agentic Attacks&lt;/a>&lt;/p></description></item><item><title>ICYMI: 2026-12-28</title><link>https://sk3rts.rocks/icymi/icymi-2026-12-28/</link><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate><guid>https://sk3rts.rocks/icymi/icymi-2026-12-28/</guid><description>&lt;hr>
 &lt;h2 id="latest-headlines">Latest Headlines&lt;/h2>
 &lt;ul>
 &lt;li>
